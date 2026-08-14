@@ -4,7 +4,7 @@
 
 Soy **Luis Guillermo** — Creative Director & Developer en Henri Barrett Studio.
 
-Construyo **herramientas que transforman procesos internos de agencia**: automatización de workflows, integraciones con Google Workspace y dashboards propios que reemplazan la fricción manual del día a día. En paralelo, exploro el **arte generativo** como lenguaje creativo: visuales en tiempo real, shaders y código que crea.
+Construyo **herramientas que transforman procesos internos de agencia**: automatización de workflows, integraciones con Google Workspace y dashboards propios que reemplazan la fricción manual del día a día. En paralelo, exploro el **arte generativo** como lenguaje creativo: visuales en tiempo real, shaders y código.
 
 **Proyectos destacados:**
 
