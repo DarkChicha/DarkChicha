@@ -1,6 +1,6 @@
 ![Banner](banner.png)
 
-### Hello there 👋
+### Hello there
 
 Soy **Luis Guillermo** — Creative Director & Developer en Henri Barrett Studio.
 
@@ -9,7 +9,7 @@ Construyo **herramientas que transforman procesos internos de agencia**: automat
 **Proyectos destacados:**
 
 - 🚀 **Dashboard (Toolkit SCS)**: suite interna de Social Content Studio — generador de guiones (estructura de 6 bloques), sorteo de Home Office con notificaciones automáticas (Calendar + Gmail) y reserva de islas de edición conectada a Basecamp. Vite + Firebase + Apps Script.
-- 🎨 **Arte generativo**: experimentos con TouchDesigner, shaders y visuales en tiempo real (OpenCV, sensores RPLidar, cámaras Orbbec).
+- 🎨 **Arte generativo**: experimentos con TouchDesigner, shaders y visuales en tiempo real (OpenCV, RPLidar, cámaras TOF).
 
 ### Skills (de mayor a menor expertise)
 
