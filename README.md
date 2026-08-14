@@ -39,6 +39,5 @@ Construyo **herramientas que transforman procesos internos de agencia**: automat
 **Conectemos:**
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/luis-guillermo-helfer-920935281)
-- 🌐 [video-editorial.web.app](https://video-editorial.web.app) — el Toolkit en vivo
 
 Ready to drive innovation, scalability, and growth within your team.
